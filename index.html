@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#5b4bdb">
+<title>تحدّي وإبداع الطالبات</title>
+<style>
+:root{--p:#5b4bdb;--p2:#796cf0;--ink:#20243a;--muted:#687086;--bg:#f5f6fc;--card:#fff;--line:#e7e9f2;--good:#16865b}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+header{background:linear-gradient(125deg,#4536b7,#8275f5);color:white;padding:24px 16px 32px}
+.wrap{max-width:1050px;margin:auto;padding:0 16px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-size:1.35rem;font-weight:800}.tag{font-size:.9rem;opacity:.9}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+button,.btn{border:0;border-radius:12px;padding:11px 15px;font:inherit;font-weight:700;cursor:pointer}
+nav button{background:#ffffff22;color:white;border:1px solid #ffffff44}
+nav button.active,nav button:hover{background:white;color:var(--p)}
+main{margin-top:-15px;padding-bottom:40px}
+.hero{background:white;border-radius:20px;padding:22px;box-shadow:0 8px 30px #27215b12;margin-bottom:18px}
+h1{font-size:1.65rem;margin:0 0 6px}h2{font-size:1.2rem;margin:0 0 14px}
+p{margin:5px 0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:18px;box-shadow:0 4px 18px #27215b08}
+.stat{font-size:1.8rem;font-weight:800;color:var(--p)}
+.section{display:none}.section.active{display:block}
+.primary{background:var(--p);color:white}.secondary{background:#efedff;color:var(--p)}.danger{background:#fff0f0;color:#b52b39}
+input,select,textarea{width:100%;padding:12px;border:1px solid #dfe2ed;border-radius:11px;font:inherit;background:white;margin:5px 0 12px;color:var(--ink)}
+label{font-weight:700;font-size:.94rem}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.item{border:1px solid var(--line);border-radius:13px;padding:13px;margin:10px 0;background:#fff}
+.item strong{display:block}.pill{display:inline-block;background:#efedff;color:var(--p);border-radius:30px;padding:2px 10px;font-size:.8rem}
+.small{font-size:.86rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse}td,th{text-align:right;padding:10px;border-bottom:1px solid var(--line)}
+footer{text-align:center;padding:22px;color:var(--muted);font-size:.85rem}
+.notice{background:#fff8df;border:1px solid #f1df9d;border-radius:13px;padding:12px;color:#735b12;margin:12px 0}
+.filelist{display:flex;flex-wrap:wrap;gap:8px}.filetag{background:#f0f1f8;border-radius:9px;padding:7px 10px;font-size:.85rem}
+.certificate{border:7px double #bda95e;text-align:center;padding:24px;background:#fffdf4;border-radius:12px;margin-top:14px}
+.certificate h2{font-size:1.7rem;color:#8b7026}
+@media(max-width:560px){h1{font-size:1.35rem}.hero{padding:17px}nav button{flex:1 1 42%}.card{padding:15px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="top"><div><div class="brand">🌟 تحدّي وإبداع الطالبات</div><div class="tag">نتعلّم، نتنافس، ونبدع معاً</div></div><span class="pill" style="background:#ffffff24;color:white">منصة تعليمية</span></div>
+ <nav id="nav">
+  <button class="active" data-tab="home">الرئيسية</button><button data-tab="quiz">المسابقات</button><button data-tab="board">المتصدرات</button><button data-tab="gallery">معرض الإبداعات</button><button data-tab="submit">أضيفي إبداعك</button><button data-tab="certificate">الشهادات</button>
+ </nav>
+</div></header>
+<main class="wrap">
+<section id="home" class="section active">
+ <div class="hero"><h1>مرحباً بكِ في عالم التحدّي والإبداع! 🎓</h1><p>مساحة تعليمية للمسابقات والاختبارات وعرض أعمال الطالبات وإنجازاتهن.</p></div>
+ <div class="grid">
+  <div class="card"><div class="stat" id="studentCount">0</div><strong>مشاركة مسجلة على هذا الجهاز</strong><p class="small">يتحدث الرقم عند تسجيل نتائج جديدة</p></div>
+  <div class="card"><div class="stat" id="scoreCount">0</div><strong>مجموع النقاط المسجلة</strong><p class="small">نقاط الاختبارات على هذا الجهاز</p></div>
+  <div class="card"><div class="stat">📚</div><strong>جميع المواد والصفوف</strong><p>اختاري المسابقة المناسبة لمادتك وصفك</p></div>
+ </div>
+ <div class="notice">تنبيه: هذه نسخة أولية تجريبية. تُحفظ البيانات على الجهاز والمتصفح المستخدم فقط، ولا تنتقل تلقائياً إلى أجهزة الطالبات الأخرى. لتفعيل حسابات حقيقية ومزامنة النتائج والملفات بين الجميع نحتاج إلى ربط المنصة بقاعدة بيانات وخدمة تسجيل دخول.</div>
+ <div class="card"><h2>كيف أبدأ؟</h2><p>1. افتحي قسم المسابقات واكتبي اسمك وصفك.</p><p>2. أجيبي عن الأسئلة ثم أرسلي إجاباتك لاحتساب النقاط.</p><p>3. شاهدي ترتيب المشاركات في لوحة المتصدرات.</p><p>4. أضيفي عملاً إلى معرض الإبداعات أو أنشئي شهادة عند استحقاقها.</p></div>
+</section>
+<section id="quiz" class="section">
+ <div class="hero"><h1>🏆 المسابقات والاختبارات</h1><p>اختبار تجريبي قصير متعدد المواد. يمكن تعديل الأسئلة لاحقاً.</p></div>
+ <div class="card">
+  <div class="row"><div><label for="student">اسم الطالبة</label><input id="student" placeholder="اكتبي اسمك"></div><div><label for="grade">الصف</label><select id="grade"><option>الأول</option><option>الثاني</option><option>الثالث</option><option>الرابع</option><option>الخامس</option><option>السادس</option><option>السابع</option><option>الثامن</option><option>التاسع</option><option>العاشر</option><option>الأول الثانوي</option><option>الثاني الثانوي</option></select></div><div><label for="subject">المادة</label><select id="subject"><option>علوم</option><option>رياضيات</option><option>اللغة العربية</option><option>اللغة الإنجليزية</option><option>التربية الإسلامية</option><option>الحاسوب</option><option>الدراسات الاجتماعية</option></select></div></div>
+  <div id="questions"></div><button class="primary" id="submitQuiz">إرسال الإجابات واحتساب النقاط</button><p id="quizMsg" aria-live="polite"></p>
+ </div>
+</section>
+<section id="board" class="section">
+ <div class="hero"><h1>🥇 لوحة المتصدرات</h1><p>النتائج المحفوظة في هذا المتصفح.</p></div>
+ <div class="card"><div id="leaderboard"></div></div>
+</section>
+<section id="gallery" class="section">
+ <div class="hero"><h1>🎨 معرض إبداعات الطالبات</h1><p>الأعمال التي تمت إضافتها من هذا الجهاز.</p></div><div id="galleryList" class="grid"></div>
+</section>
+<section id="submit" class="section">
+ <div class="hero"><h1>📤 أضيفي إبداعك</h1><p>أضيفي صورة أو فيديو أو ملفاً مع وصف قصير.</p></div>
+ <div class="card"><label for="workName">عنوان العمل</label><input id="workName" placeholder="مثلاً: تجربة علمية ممتعة"><label for="workStudent">اسم الطالبة</label><input id="workStudent" placeholder="اسم الطالبة"><label for="workDesc">وصف العمل</label><textarea id="workDesc" rows="3" placeholder="اكتبي نبذة قصيرة عن العمل"></textarea><label for="workFile">اختاري صورة أو فيديو أو ملفاً</label><input id="workFile" type="file" accept="image/*,video/*,.pdf,.doc,.docx,.ppt,.pptx"><button class="primary" id="addWork">إضافة إلى المعرض</button><p class="small">ملاحظة: في هذه النسخة تبقى الملفات محلياً في المتصفح ولا تُرفع إلى خادم مشترك.</p><p id="workMsg"></p></div>
+</section>
+<section id="certificate" class="section">
+ <div class="hero"><h1>📜 الشهادات الإلكترونية</h1><p>أنشئي شهادة تقدير باسم الطالبة عند تحقيق 3 نقاط أو أكثر.</p></div>
+ <div class="card"><label for="certName">اسم الطالبة</label><input id="certName" placeholder="الاسم كما سيظهر في الشهادة"><button class="primary" id="makeCert">إنشاء الشهادة</button><div id="certArea"></div></div>
+</section>
+</main>
+<footer>© منصة تحدّي وإبداع الطالبات — نسخة تجريبية أولية</footer>
+<script>
+const $=id=>document.getElementById(id);
+const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch{return d}};
+const save=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+const questions=[
+ {q:"ما الكوكب المعروف بالكوكب الأحمر؟",a:["الأرض","المريخ","الزهرة"],c:1},
+ {q:"ناتج 7 × 8 يساوي:",a:["54","56","64"],c:1},
+ {q:"أيّ مما يلي من علامات الترقيم؟",a:["الفاصلة ،","الحرف ب","العدد 5"],c:0}
+];
+function drawQuestions(){$("questions").innerHTML=questions.map((q,i)=>`<div class="item"><strong>${i+1}. ${q.q}</strong>${q.a.map((a,j)=>`<label style="display:block;font-weight:400"><input style="width:auto;margin:7px" type="radio" name="q${i}" value="${j}">${a}</label>`).join("")}</div>`).join("")}
+function refresh(){
+ const scores=read("scores",[]),works=read("works",[]);
+ $("studentCount").textContent=new Set(scores.map(x=>x.name)).size;
+ $("scoreCount").textContent=scores.reduce((s,x)=>s+x.points,0);
+ const sorted=[...scores].sort((a,b)=>b.points-a.points);
+ $("leaderboard").innerHTML=sorted.length?`<table><thead><tr><th>الترتيب</th><th>الطالبة</th><th>الصف</th><th>المادة</th><th>النقاط</th></tr></thead><tbody>${sorted.map((x,i)=>`<tr><td>${i+1}</td><td>${esc(x.name)}</td><td>${esc(x.grade)}</td><td>${esc(x.subject)}</td><td><b>${x.points}</b></td></tr>`).join("")}</tbody></table>`:"<p>لا توجد نتائج بعد. شاركي في مسابقة لتظهري هنا.</p>";
+ $("galleryList").innerHTML=works.length?works.map(w=>`<div class="card"><strong>${esc(w.title)}</strong><p>${esc(w.student)} — ${esc(w.desc)}</p><span class="pill">${esc(w.fileName||"عمل مرفق")}</span></div>`).join(""):"<div class='card'><p>لا توجد أعمال مضافة بعد.</p></div>";
+}
+function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+$("nav").addEventListener("click",e=>{const b=e.target.closest("button[data-tab]");if(!b)return;document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll(".section").forEach(x=>x.classList.toggle("active",x.id===b.dataset.tab));refresh()});
+drawQuestions();refresh();
+$("submitQuiz").onclick=()=>{const name=$("student").value.trim();if(!name){$("quizMsg").textContent="يرجى كتابة اسم الطالبة أولاً.";return}let points=0,answered=0;questions.forEach((q,i)=>{const v=document.querySelector(`input[name=q${i}]:checked`);if(v){answered++;if(+v.value===q.c)points++}});if(answered<questions.length){$("quizMsg").textContent="أجيبي عن جميع الأسئلة قبل الإرسال.";return}const scores=read("scores",[]);scores.push({name,grade:$("grade").value,subject:$("subject").value,points,date:new Date().toLocaleDateString("ar")});save("scores",scores);$("quizMsg").textContent=`أحسنتِ ${name}! حصلتِ على ${points} من ${questions.length} نقاط.`;refresh()};
+$("addWork").onclick=()=>{const f=$("workFile").files[0],title=$("workName").value.trim(),student=$("workStudent").value.trim();if(!f||!title||!student){$("workMsg").textContent="يرجى إدخال العنوان واسم الطالبة واختيار ملف.";return}if(f.size>2*1024*1024){$("workMsg").textContent="حجم الملف أكبر من 2 ميغابايت في هذه النسخة التجريبية.";return}const works=read("works",[]);works.push({title,student,desc:$("workDesc").value,fileName:f.name,type:f.type});save("works",works);$("workMsg").textContent="تمت إضافة بيانات العمل إلى المعرض على هذا الجهاز.";refresh()};
+$("makeCert").onclick=()=>{const name=$("certName").value.trim();if(!name){$("certArea").textContent="اكتبي اسم الطالبة أولاً.";return}const scores=read("scores",[]),total=scores.filter(x=>x.name===name).reduce((s,x)=>s+x.points,0);if(total<3){$("certArea").textContent=`لم تصل ${name} إلى 3 نقاط بعد. مجموع نقاطها المسجل: ${total}.`;return}$("certArea").innerHTML=`<div class="certificate"><div>🌟 منصة تحدّي وإبداع الطالبات 🌟</div><h2>شهادة تقدير</h2><p>تُمنح هذه الشهادة للطالبة</p><h1>${esc(name)}</h1><p>تقديراً لتميزها ومشاركتها الفاعلة في الأنشطة والمسابقات التعليمية.</p><p>مع تمنياتنا لها بمزيد من النجاح والإبداع</p><p>${new Date().toLocaleDateString("ar")}</p></div><button class="secondary" onclick="window.print()">طباعة / حفظ PDF</button>`};
+</script>
+</body></html>
